@@ -21,7 +21,7 @@
 # base: runtime packages
 ##############################################################################
 # The tag is written out here (not via an ARG) so Dependabot can bump it.
-FROM amazonlinux:2023.12.20261021.0 AS base
+FROM amazonlinux:2023.12.20261219.0 AS base
 
 ENV container=docker
 ENV BOITHOHOME=/home/boitho/boithoTools
